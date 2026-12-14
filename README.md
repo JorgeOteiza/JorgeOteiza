@@ -1,69 +1,33 @@
 # Hola, soy Jorge Oteiza
 
-Soy desarrollador full stack y construyo aplicaciones que conectan interfaces, APIs, reglas de negocio y bases de datos.
+Soy desarrollador full stack junior en Valparaíso, Chile. Trabajo con React, TypeScript y Python para construir aplicaciones que integran interfaces, APIs REST y bases de datos. Busco incorporarme a un equipo de desarrollo de software y seguir creciendo a partir de mi experiencia en proyectos independientes y colaborativos.
 
-Trabajo principalmente con React, TypeScript, Python, Flask y FastAPI. Me interesa entender las necesidades de quienes usan una aplicación y desarrollar soluciones que puedan mantenerse y evolucionar.
+[Portafolio](https://jorgeoteiza.github.io/) · [LinkedIn](https://www.linkedin.com/in/jorgecancinooteiza/) · [Get on Board](https://www.getonbrd.com/p/jorge-cancino-oteiza) · [Correo](mailto:oteiza.jor@gmail.com)
 
-Desde noviembre de 2024 desarrollo proyectos personales. Actualmente también trabajo en Minimarket Manager, una aplicación para la operación de un minimarket real.
-
-## Proyecto principal
+## Proyecto destacado
 
 ### [Minimarket Manager](https://github.com/JorgeOteiza/minimarket-pos)
 
-Sistema de gestión comercial que combina operación local y administración remota.
+Desarrollé un sistema de ventas e inventario que un minimarket familiar usa a diario. El negocio necesitaba seguir vendiendo durante los cortes de internet, así que implementé el registro de ventas y el descuento de stock en el computador de la caja, con sincronización al recuperar la conexión.
 
-- POS en el PC principal para registrar ventas y descontar stock, incluso sin internet.
-- Administración de productos, precios, inventario, sacos y paquetes.
-- Reportes, estadísticas, historial de movimientos y respaldos.
-- Backend local con Flask, SQLAlchemy y SQLite.
-- Frontend con React, TypeScript y Vite.
-- Sincronización cuando hay conexión a internet.
-- Supabase para almacenamiento remoto y autenticación de administradoras.
-- Vista web de administración desplegada en Render, con acceso para cuentas autorizadas.
-- Interfaz adaptada a celulares y tablets, con estados de carga y mensajes de sincronización.
-- Distribución como aplicación instalable para Windows.
+- **Caja local.** Aplicación instalable para Windows con punto de venta, inventario, reportes y respaldos. Usa React y TypeScript en la interfaz, y Flask, SQLAlchemy y SQLite para la lógica y los datos locales.
+- **Administración remota.** Interfaz web para consultar y gestionar productos e inventario con acceso autorizado. Usa Supabase para autenticación y datos remotos, y Render para el servicio que recibe la sincronización.
 
-El PC principal incluye POS y administración. La vista remota ofrece solo administración y requiere conexión.
+También diagnostiqué la lentitud de la tabla de productos y comprobé la mejora en el computador que usa el negocio.
 
 ## Otros proyectos
 
-- [AuthFlow](https://github.com/JorgeOteiza/authflow-react-flask): gestión de cuentas y sesiones con JWT en cookies HttpOnly, protección CSRF, PostgreSQL, Redis y pruebas automatizadas.
-- [Travel Calculator](https://github.com/JorgeOteiza/travel.calculator): estimación de consumo y costo de combustible según el vehículo y las condiciones de la ruta.
-- [Short URL](https://github.com/JorgeOteiza/Short-url): aplicación para acortar enlaces, generar códigos QR y consultar visitas, con FastAPI y React.
-- [El Rincón del Vino](https://github.com/JorgeOteiza/final-project-FT22-g2_sitio.Web_E-Comerce): e-commerce desarrollado en equipo y posteriormente mantenido y mejorado de forma individual.
-- [Archivo Galáctico de Star Wars](https://github.com/JorgeOteiza/project_Blog_de_StarWars): exploración de personajes, vehículos y planetas mediante SWAPI, con favoritos persistentes.
+- **Travel Calculator.** Estima el consumo y costo de combustible por tramos de una ruta y permite guardar el historial de cálculos. Usa React, Flask y PostgreSQL. [Código](https://github.com/JorgeOteiza/travel.calculator)
+- **AuthFlow.** Aplicación de registro, inicio de sesión y gestión de cuentas con React y Flask. Incluye sesiones con JWT en cookies HttpOnly, protección CSRF y pruebas automatizadas. [Código](https://github.com/JorgeOteiza/authflow-react-flask)
+- **El Rincón del Vino.** E-commerce con React que desarrollé en un equipo de cuatro personas y luego seguí manteniendo de forma individual. [Código](https://github.com/JorgeOteiza/final-project-FT22-g2_sitio.Web_E-Comerce)
+- **Short URL.** Aplicación con React y FastAPI para acortar enlaces, generar códigos QR y consultar visitas. [Código](https://github.com/JorgeOteiza/Short-url)
 
-## Tecnologías y herramientas
+## Cómo trabajo
 
-- **Frontend:** React, TypeScript, JavaScript, React Router, Vite, HTML y CSS.
-- **Backend y APIs:** Python, Flask, FastAPI, SQLAlchemy, APIs REST y JWT.
-- **Datos e infraestructura:** PostgreSQL, SQLite, Supabase, Redis, Docker, Neon y Render.
-- **Pruebas y colaboración:** pytest, Vitest, Playwright, Git, GitHub Actions, Postman y Figma.
-- **Distribución:** PyInstaller.
+Me formé en desarrollo full stack en 4Geeks Academy. Mi experiencia previa como preparador físico me enseñó a escuchar, planificar y adaptar mi trabajo a las necesidades de cada persona.
 
-## Cómo trabajo con IA
-
-Utilizo asistentes de IA como apoyo al desarrollo: defino el contexto y los requisitos, reviso el código generado y valido su integración y funcionamiento.
-
-Mi proceso incluye comprender las soluciones propuestas, contrastarlas con las necesidades del proyecto y comprobar los recorridos afectados. Continúo formándome en inteligencia artificial generativa y herramientas aplicadas al desarrollo de software.
-
-## Sobre mi trayectoria
-
-Me formé como desarrollador full stack en 4Geeks Academy y complemento mi aprendizaje con proyectos y formación continua.
-
-Antes de dedicarme al software trabajé como preparador físico. Esa experiencia fortaleció mi disciplina, comunicación, planificación y capacidad para adaptar soluciones a necesidades individuales.
-
-Busco incorporarme a un equipo donde pueda contribuir al desarrollo de productos completos y seguir creciendo profesionalmente.
+Uso Git, pytest y Vitest para trabajar y verificar cambios. También uso asistentes como Codex y Claude Code para investigar errores y revisar código. Defino el contexto, reviso las propuestas y valido los cambios con pruebas y recorridos de la aplicación.
 
 ## English
 
-I'm a full-stack developer working with React, TypeScript and Python. I build practical applications that connect user interfaces, APIs and databases.
-
-My main project, Minimarket Manager, combines an offline POS with synchronization and remote administration. I use AI assistants to support development by defining context, reviewing generated code and validating its integration and behavior.
-
-## Contacto
-
-- [Portafolio](https://jorgeoteiza.github.io/)
-- [LinkedIn](https://www.linkedin.com/in/jorgecancinooteiza/)
-- [Get on Board](https://www.getonbrd.com/p/jorge-cancino-oteiza)
-- Email: oteiza.jor@gmail.com
+I'm a junior full-stack developer based in Valparaíso, Chile. I work with React, TypeScript, and Python. I built Minimarket Manager, a point-of-sale and inventory system used daily by a family-run store. It records sales and updates stock offline, then syncs when the connection returns. I'm looking for a junior software development role.
