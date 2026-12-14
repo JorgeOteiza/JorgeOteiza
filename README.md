@@ -24,9 +24,9 @@ También diagnostiqué la lentitud de la tabla de productos y comprobé la mejor
 
 ## Cómo trabajo
 
-Antes de implementar un cambio, reviso qué necesita la persona que usa la aplicación y qué flujos se verán afectados.
+Aplico la **adaptabilidad** al ajustar la solución a las condiciones de uso, como mantener operativa la caja durante un corte de internet. Pongo en práctica mi **capacidad de aprendizaje** al investigar herramientas y probarlas frente a una necesidad concreta. Uso **criterio técnico** para evaluar las propuestas según los flujos que afectan y validar los cambios antes de integrarlos.
 
-Uso Git, pytest y Vitest para trabajar y verificar cambios. También uso asistentes como Codex y Claude Code para investigar errores y revisar código. Defino el contexto, reviso las propuestas y valido los cambios con pruebas y recorridos de la aplicación.
+Uso Git, pytest y Vitest para trabajar y verificar cambios. También uso asistentes como Codex y Claude Code para investigar errores y revisar código. Reviso el código y compruebo los recorridos afectados con pruebas automatizadas y manuales.
 
 ## English
 
