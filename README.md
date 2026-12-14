@@ -1,6 +1,6 @@
 # Hola, soy Jorge Oteiza
 
-Soy desarrollador full stack junior en Valparaíso, Chile. Trabajo con React, TypeScript y Python para construir aplicaciones que integran interfaces, APIs REST y bases de datos. Busco incorporarme a un equipo de desarrollo de software y seguir creciendo a partir de mi experiencia en proyectos independientes y colaborativos.
+Soy desarrollador full stack junior. Construyo aplicaciones web con React, TypeScript y Python, desde la interfaz hasta las APIs y la base de datos. Busco sumarme a un equipo de desarrollo donde pueda aportar mi experiencia en proyectos independientes y colaborativos.
 
 [Portafolio](https://jorgeoteiza.github.io/) · [LinkedIn](https://www.linkedin.com/in/jorgecancinooteiza/) · [Get on Board](https://www.getonbrd.com/p/jorge-cancino-oteiza) · [Correo](mailto:oteiza.jor@gmail.com)
 
@@ -24,10 +24,10 @@ También diagnostiqué la lentitud de la tabla de productos y comprobé la mejor
 
 ## Cómo trabajo
 
-Me formé en desarrollo full stack en 4Geeks Academy. Mi experiencia previa como preparador físico me enseñó a escuchar, planificar y adaptar mi trabajo a las necesidades de cada persona.
+Antes de implementar un cambio, reviso qué necesita la persona que usa la aplicación y qué flujos se verán afectados.
 
 Uso Git, pytest y Vitest para trabajar y verificar cambios. También uso asistentes como Codex y Claude Code para investigar errores y revisar código. Defino el contexto, reviso las propuestas y valido los cambios con pruebas y recorridos de la aplicación.
 
 ## English
 
-I'm a junior full-stack developer based in Valparaíso, Chile. I work with React, TypeScript, and Python. I built Minimarket Manager, a point-of-sale and inventory system used daily by a family-run store. It records sales and updates stock offline, then syncs when the connection returns. I'm looking for a junior software development role.
+I'm a junior full-stack developer. I work with React, TypeScript, and Python. I built Minimarket Manager, a point-of-sale and inventory system used daily by a family-run store. It records sales and updates stock offline, then syncs when the connection returns. I'm looking for a junior software development role.
