@@ -2,7 +2,7 @@
 
 Soy desarrollador full stack junior. Construyo aplicaciones web con React, TypeScript y Python, desde la interfaz hasta las APIs y la base de datos. Busco sumarme a un equipo de desarrollo donde pueda aportar mi experiencia en proyectos independientes y colaborativos.
 
-[Portafolio](https://jorgeoteiza.github.io/) · [LinkedIn](https://www.linkedin.com/in/jorgecancinooteiza/) · [Get on Board](https://www.getonbrd.com/p/jorge-cancino-oteiza) · [Correo](mailto:oteiza.jor@gmail.com)
+[Portafolio](https://jacou.cl/) · [LinkedIn](https://www.linkedin.com/in/jorgecancinooteiza/) · [Get on Board](https://www.getonbrd.com/p/jorge-cancino-oteiza) · [Correo](mailto:oteiza.jor@gmail.com)
 
 ## Proyecto destacado
 
@@ -14,6 +14,8 @@ Desarrollé un sistema de ventas e inventario que un minimarket familiar usa a d
 - **Administración remota.** Interfaz web para consultar y gestionar productos e inventario con acceso autorizado. Usa Supabase para autenticación y datos remotos, y Render para el servicio que recibe la sincronización.
 
 También diagnostiqué la lentitud de la tabla de productos y comprobé la mejora en el computador que usa el negocio.
+
+[Ver video demostrativo de Minimarket Manager](https://www.linkedin.com/feed/update/urn:li:activity:7541161666932011012/)
 
 ## Otros proyectos
 
