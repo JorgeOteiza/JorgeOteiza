@@ -15,7 +15,7 @@ Desarrollé un sistema de ventas e inventario que un minimarket familiar usa a d
 
 También diagnostiqué la lentitud de la tabla de productos y comprobé la mejora en el computador que usa el negocio.
 
-[Ver video demostrativo de Minimarket Manager](https://jacou.cl/#proyectos)
+[Ver video demostrativo de Minimarket Manager (33 s)](https://jacou.cl/projects/minimarket-pos/minimarket-manager-app.mp4)
 
 ## Otros proyectos
 
